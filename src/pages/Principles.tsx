@@ -5,17 +5,16 @@ import residents from "../assets/images/moore_town_residents.jpg";
 
 export function Principles() {
   return (
-    <main className="mx-auto max-w-6xl px-5 pt-14 pb-16 sm:pt-16">
+    <main className="mx-auto max-w-6xl px-5 pt-12 pb-16 sm:px-6 sm:pt-16">
       <SectionHeader eyebrow="Our commitments" title="Principles that shape every decision">
         These are the values we return to as we support learners and steward community contributions.
       </SectionHeader>
 
-      <img 
+      <img
         src={residents}
-        className="aspect-[4/3] mt-10 sm:mt-12"
+        className="mt-10 aspect-[4/3] w-full rounded-xl object-cover shadow-md sm:mt-12"
         alt="Moore Town residents gathering."
-        >
-      </img>
+      />
 
       <div className="mt-10 divide-y divide-stone-200 sm:mt-12">
         {content.keyPrinciples.map((principle, index) => (
@@ -29,7 +28,7 @@ export function Principles() {
             </span>
             <div>
               <h2 className="font-serif text-2xl text-brand-900 sm:text-3xl">{principle.title}</h2>
-              <p className="mt-3 max-w-2xl leading-7 text-stone-600">{principle.description}</p>
+              <p className="mt-3 max-w-2xl text-base leading-7 text-stone-600 sm:text-lg sm:leading-8">{principle.description}</p>
             </div>
           </article>
         ))}

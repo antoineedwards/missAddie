@@ -13,7 +13,7 @@ export function Administrators() {
   const categories = ["Executive Committee", "Advisory Board"];
 
   return (
-    <main className="mx-auto max-w-6xl px-5 pt-14 pb-16 sm:pt-16">
+    <main className="mx-auto max-w-6xl px-5 pt-12 pb-16 sm:px-6 sm:pt-16">
       <SectionHeader eyebrow="Our people" title="Fund administrators">
         The fund is guided by community members who bring care, accountability, and practical
         experience to every decision.
@@ -40,12 +40,12 @@ export function Administrators() {
                         className="aspect-[4/3] w-full object-cover"
                       />
                     </div>
-                    <h3 className="mt-4 font-serif text-xl text-brand-900 sm:mt-5 sm:text-2xl">
+                    <h3 className="mt-4 font-serif text-2xl text-brand-900 sm:mt-5">
                       {person.name}
                     </h3>
-                    <p className="mt-1 text-sm text-stone-600 sm:text-base">{role}</p>
+                    <p className="mt-1.5 text-base text-stone-600 sm:text-lg">{role}</p>
                     {responsibility && (
-                      <span className="mt-3 inline-block rounded-full bg-brand-50 px-3 py-1 text-xs font-bold uppercase tracking-wide text-brand-700">
+                      <span className="mt-3 inline-block rounded-full bg-brand-50 px-3.5 py-1.5 text-sm font-bold uppercase tracking-wide text-brand-700">
                         {responsibility}
                       </span>
                     )}

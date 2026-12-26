@@ -3,7 +3,19 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { @apply m-0 bg-stone-50 font-sans text-stone-800 antialiased; }
-  a { @apply transition-colors; }
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+  @screen sm {
+    html {
+      font-size: 17px;
+    }
+  }
+  body {
+    @apply m-0 bg-stone-50 font-sans text-base leading-relaxed text-stone-800 antialiased overflow-x-clip;
+  }
+  a {
+    @apply transition-colors;
+  }
 }
